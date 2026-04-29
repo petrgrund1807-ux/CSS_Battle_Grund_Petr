@@ -1,0 +1,72 @@
+.logo_obrazek{
+    margin-left: 20px;
+    position: absolute;
+}
+
+.header-container {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.header-icons{
+    text-align: right;
+
+}
+
+.pozadi{
+    position: absolute;
+}
+
+.hero-title{
+    position: relative;
+    color: #d4601c;
+    font-size: 100px;
+    padding-left: 50px;
+    padding-top: 250px;
+}
+
+
+.hero-text{
+    position: relative;
+    padding-left: 50px;
+    font-size: 20px;
+}
+
+.hero-form{
+    position: relative;
+    padding-left: 50px;
+}
+
+.hero-input{
+    width: 300px;
+    height: 40px;
+    font-size: 15px;
+
+}
+
+.hero-submit{
+    width: 100px;
+    height: 40px;
+    background-color: #d4601c;
+    color: #fff;
+    font-size: 23px;
+}
+
+.hero-credit{
+    position: relative;
+    padding-left: 50px;
+    padding-top: 100px;
+}
+
+.step-card-orange {
+    background: #ef6c00;
+}
+.step-card-red {
+    background: #f44336;
+}
+.step-card-dark {
+    background: #263238;
+}
+.step-card-gray {
+    background: #616161;
+}
